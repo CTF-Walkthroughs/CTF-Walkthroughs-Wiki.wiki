@@ -4,6 +4,7 @@ Check back frequently for new CTF walkthrough writeups and youtube links! Enjoy.
 All of the walkthrough videos can be viewed here: [#CTF_Walkthroughs Youtube Channel](https://www.youtube.com/channel/UCPrUYiDFO9rKfkLNCi2QUaA)
 
 ## **Easy**
+Agent Sudo (TryHackMe)
 
 ## **Medium**
 [Services (TryHackMe)](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/wiki/%22Services%22-TryHackMe-Write%E2%80%90up)
