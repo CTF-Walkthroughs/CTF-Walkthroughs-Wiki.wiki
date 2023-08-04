@@ -6,7 +6,8 @@
 This is the writeup for the Services CTF challenge on TryHackMe!
 https://tryhackme.com/room/services
 ## tutorial video
-https://www.youtube.com/watch?v=mjh3ZKHNIic
+
+[![services-title-thumbnail](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/assets/97861439/62ffa5b7-f3c0-4f92-bac7-ac829506e876)](https://www.youtube.com/watch?v=mjh3ZKHNIic)
 
 tags: enumerate, hash cracking, exploit, brute-force, kerbrute
 
