@@ -4,7 +4,7 @@
 This is the writeup for the Agent Sudo CTF on TryHackMe!
 https://tryhackme.com/room/agentsudoctf
 
-[video tutorial](https://www.youtube.com/watch?v=a6HIsfRSQfk)
+[![Screenshot from 2023-08-04 16-07-48](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/assets/97861439/b952a38a-8d60-45ae-b2f2-95cd27f06420)](https://www.youtube.com/watch?v=a6HIsfRSQfk)
 
 tags: enumerate, hash cracking, exploit, brute-force
 
