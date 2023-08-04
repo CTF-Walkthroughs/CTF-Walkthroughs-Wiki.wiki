@@ -1,7 +1,6 @@
-Blueprint
+# Blueprint
 
-
-[![Screenshot 2023-06-13 132623](https://github.com/CTF-Walkthroughs/blueprint-walkthrough/assets/97861439/ce0abed5-dd03-4179-830f-2e0c881ef500)](https://www.youtube.com/watch?v=L6bjYuwfu08&t=2s)
+[![Screenshot from 2023-08-04 16-49-27](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/assets/97861439/54b53eab-5063-41ba-957b-bfbbf919eccc)](https://www.youtube.com/watch?v=L6bjYuwfu08&t=2s)
 
 # blueprint-walkthrough
 This is a CTF walkthrough of the machine blueprint on THM
