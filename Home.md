@@ -9,4 +9,6 @@ All of the walkthrough videos can be viewed here: [#CTF_Walkthroughs Youtube Cha
 ## **Medium**
 [Services (TryHackMe)](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/wiki/%22Services%22-TryHackMe-Write%E2%80%90up)
 
+[Gatekeeper (TryHackMe)](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/wiki/Gatekeeper-(TryHackMe))
+
 ## **Hard**
