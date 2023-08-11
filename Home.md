@@ -14,4 +14,4 @@ All of the walkthrough videos can be viewed here: [#CTF_Walkthroughs Youtube Cha
 ### [Gatekeeper (TryHackMe)](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/wiki/Gatekeeper-(TryHackMe))
 
 # **Hard**
-### [Jurassic Park](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/wiki/Jurassic-Park-(TryHackMe))
+### [Jurassic Park (TryHackMe)](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/wiki/Jurassic-Park-(TryHackMe))
