@@ -2,7 +2,7 @@
 
 ![Screenshot from 2023-08-11 16-12-35](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/assets/97861439/46743e17-6b56-4285-9a0c-4b465b64fa3a)
 
-This is the writeup for the Jurassic Park CTF on TryHackMe!
+This is the writeup for the Jurassic Park CTF on TryHackMe! This box involves some sql injection in order to gain credentials to a linux server. The privesc pathway is a classic linux bin exploit.
 
 https://tryhackme.com/room/jurassicpark
 
