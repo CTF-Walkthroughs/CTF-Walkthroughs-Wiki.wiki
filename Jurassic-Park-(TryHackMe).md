@@ -31,8 +31,6 @@ On the landing page we see a link to a store and hear the JP theme song. A quick
 
 Looking at how the address changes for each of the packages, I noticed a pattern id=1, id=2, id=3. Playing around with this I tried id=4 and id=5 and discovered a message on the id=5 page.
 
-![Screenshot from 2023-08-12 17-17-49](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/assets/97861439/8622a9b0-e034-4649-87c2-7ca95aed71ea)
-
 Here is the secret message:
 ![Screenshot from 2023-08-12 17-23-53](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/assets/97861439/68076580-4100-4525-a6da-43e6f276dc0f)
 
