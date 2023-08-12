@@ -1,8 +1,11 @@
 # Jurassic Park Write-up
+
 ![Screenshot from 2023-08-11 16-12-35](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/assets/97861439/46743e17-6b56-4285-9a0c-4b465b64fa3a)
+
 
 This is the writeup for the Jurassic Park CTF on TryHackMe!
 https://tryhackme.com/room/jurassicpark
+![jurassic park ctf walkthrough](https://github.com/CTF-Walkthroughs/CTF-Walkthroughs-Wiki/assets/97861439/75760766-ef37-487b-8dd7-a7047c0f9cd1)
 
 [![Screenshot)](https://www.youtube.com/)
 
